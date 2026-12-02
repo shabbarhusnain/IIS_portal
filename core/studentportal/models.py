@@ -56,7 +56,7 @@ class Student(models.Model):
     semester=models.ForeignKey(Semester,on_delete=models.CASCADE, related_name='studentsemester', null=True, blank=True)
     std_name = models.CharField(max_length=100)
     std_father_name = models.CharField(max_length=100)
-    std_phone = models.IntegerField()
+    std_phone = models.BigIntegerField()
     std_email = models.EmailField(null=True, blank=True)
     std_dob=models.DateField(null=True, blank=True)
     std_age=models.IntegerField(null=True, blank=True)
